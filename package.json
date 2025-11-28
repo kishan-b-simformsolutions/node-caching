@@ -1,0 +1,27 @@
+{
+  "name": "node-caching-poc",
+  "version": "1.0.0",
+  "description": "Comprehensive Node.js Caching POC with Redis integration",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"No test specified\" "test": "node test.js""test": "node test.js" exit 1",
+    "setup": "npm install && echo 'Setup complete! Start Redis server and run: npm start'"
+  },
+  "keywords": ["nodejs", "caching", "redis", "memory-cache", "performance"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "redis": "^4.6.10",
+    "node-cache": "^5.1.2",
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
